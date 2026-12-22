@@ -1,0 +1,67 @@
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*_local.json
+# Datasets, arrays, predictions, generated text and checkpoints
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.parquet
+*.arrow
+*.csv
+*.jsonl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+*.flac
+# Runtime directories
+**/runs/
+**/reference/
+**/outputs/
+**/results/
+**/checkpoints/
+**/cache/
+**/.cache/
+work/
+local/
+assets/*
+!assets/README.md
+data/*
+!data/README.md
+!data/.gitkeep
+# Archives, environments and editor files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Track explanatory placeholder, never real checkpoints
+!checkpoints/
+checkpoints/*
+!checkpoints/README.md
+.local/

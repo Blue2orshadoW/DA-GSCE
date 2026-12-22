@@ -1,0 +1,3 @@
+# Reuse existing environment; do not reinstall/upgrade torch.
+# Expected: Python3.8, torch1.9.0+cu111, numpy1.24.4, transformers4.30.2
+# Other imports: Python standard library only.

@@ -1,0 +1,72 @@
+{
+  "schema": "MOSI_LOCAL_STAGE4_CONDITIONAL_LAST12_V1",
+  "dataset": "MOSI",
+  "TEST_used": false,
+  "seeds": [
+    2027
+  ],
+  "presets": [
+    {
+      "epochs": 32,
+      "patience": 6,
+      "batch_size": 4,
+      "eval_batch_size": 4,
+      "accumulation": 8,
+      "cpu_threads": 4,
+      "weight_decay": 0.0001,
+      "dropout": 0.15,
+      "decay_policy": "all",
+      "scheduler": "constant",
+      "warmup_ratio": 0.0,
+      "end_lr_factor": 1.0,
+      "use_ema": false,
+      "ema_decay": 0.99,
+      "name": "last12_blocks",
+      "lr": 0.000125,
+      "bert_lr": 2e-05
+    }
+  ],
+  "base_raw": "lower_head",
+  "expected_initial_state_SHA256": {
+    "2027": "4ae9076986985718e92a43febe0720cb51304f29e9dccd8af0a4c333624015f3"
+  },
+  "activation": {
+    "root_authorized": true,
+    "all_six_registered_cases_complete": true,
+    "completed_cases": [
+      "slow_head",
+      "lower_head",
+      "ema",
+      "ordinal7",
+      "hybrid_mse",
+      "text_view_aux"
+    ],
+    "qualifier_count": 0,
+    "six_case_decision_path": "external/SIX_CASE_DECISION_FROZEN.json",
+    "six_case_decision_SHA256": "0295bb9265482c2cb4009131b78e69d17b2f28f7f520b17890901036ff84e5c4",
+    "five_case_decision_path": "external/FIVE_CASE_DECISION_FROZEN.json",
+    "five_case_decision_SHA256": "795ee2812496aeb2264484587a14cbdd4e6e61f3334227d000526ead90b524f0",
+    "root_registration_path": "external/LOCAL_REFINEMENT_REGISTRATION.json",
+    "root_registration_SHA256": "773ac349521f9fdc94320230667cc53e83f57496fa060dd8ef04c7dede95bcd3",
+    "predeclaration_path": "external/PREDECLARED_CONDITIONAL_PROTOCOL.json",
+    "predeclaration_SHA256": "a97dd64d4d9170e29c2d1d5e5d05ea03a44a8b5af74e0662925558da6b3dd681",
+    "activated_UTC": "2026-12-19T01:55:25.018461+00:00"
+  },
+  "selection": {
+    "metric": "full VALID native MAE",
+    "min_delta": 1e-06,
+    "patience": 6,
+    "max_epochs": 32,
+    "selected_weight_state": "raw",
+    "selected_reload_prediction_max_gap": 1e-06
+  },
+  "training_scope": "same original model, encoder12blocks train; embeddings/pooler frozen eval; original nativeL1; increased trainable count disclosed",
+  "replication_followup": {
+    "rationale": "exploratory_secondary_two_regression_followup",
+    "original_primary_gate_passed": false,
+    "authorization_path": "external/AUTHORIZED_REPLICATION.json",
+    "authorization_SHA256": "0c836d6c44d0b7ae912cf3e47aa4b87ee0c748c882f3673291ef544f0b526c78",
+    "matched_control_complete_SHA256": "46b1964bab845e00ac947911425a7fc4d6ac746bb0da66140e40455e52598858",
+    "matched_control_folder": "external/lower_head_seed2027"
+  }
+}

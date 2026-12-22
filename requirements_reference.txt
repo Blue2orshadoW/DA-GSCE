@@ -1,0 +1,5 @@
+# Reuse the recorded reference environment; Torch/CUDA are not installed by this file.
+# Python3.8.10; torch1.9.0+cu111
+numpy==1.24.4
+transformers==4.30.2
+einops==0.6.1

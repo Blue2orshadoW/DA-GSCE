@@ -1,0 +1,134 @@
+{
+  "schema": "five_slot_modality_resource_pins_v1",
+  "source": "Accepted 2026-12-13 TRAIN/VALID resource receipt; current source/description/encoder inputs unchanged",
+  "TEST_used": false,
+  "datasets": {
+    "CH_SIMS": {
+      "cache_suffix": "ch_sims_c9e20c13ec04_fullseq_v1",
+      "cache_manifest_SHA256": "631545d5d079571f4e22a655875344986acde5b5847453f16fe96eacab4c9143",
+      "cache_schema": "CompleteModel_full_raw_TRAIN_VALID_v1",
+      "N": {
+        "train": 1368,
+        "valid": 456
+      },
+      "raw_SHA256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+      "description_SHA256": {
+        "train": "2894705983e536e2083f87dc0af7e8bec788569ae674f26ad728119bcad9ce64",
+        "valid": "19daa9cd4f7a61ac0dd27883eb895eb83a150882e310f5463eb872d7c3a884c4"
+      },
+      "bert_files_SHA256": {
+        "config.json": "88af762cfb15fa9ce183c84dcbfdc9d635196ba635dfe81f265fdd21d67f4c4c",
+        "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+        "tokenizer_config.json": "0f6d13e6f4da6f9e24f22ada6bc3be571123d858d7c0c05a8a7cd55a9c23c2e8",
+        "tokenizer.json": "55c5edcfb8936895e019b2d8f97dcb547734f25b29f95009155f4c8c15649aae",
+        "pytorch_model.bin": "8a693db616eaf647ed2bfe531e1fa446637358fc108a8bf04e8d4db17e837ee9"
+      },
+      "last_registered_cache": "external/ch_sims_c9e20c13ec04_fullseq_v1",
+      "last_registered_bert": "external/bert-base-chinese",
+      "baseline_checkpoints": {
+        "2026": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "1e1b69763a35eeeff6f4c3d90f119c7af48d0f9aaea632ec77f4527b7b767caa",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2027": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "fd3c7128875ca61cebcf5a3a94965020b260ee05d78904f46d4a7c9b1e09be52",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2028": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "afe8a42aa791e080057bf2981f575b0905df08bdbbe2f6d9b9242c2f814eba77",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        }
+      }
+    },
+    "CH_SIMSV2": {
+      "cache_suffix": "simsv2_c5327d86ff15_fullseq_v2",
+      "cache_manifest_SHA256": "3df4bd4e1a0bb8c73e16cef80e3e351f2d911248ff15db181e1544a0a54765ee",
+      "cache_schema": "ChineseFrontend_SIMSv2_full_positions_v2",
+      "N": {
+        "train": 2722,
+        "valid": 647
+      },
+      "raw_SHA256": "c5327d86ff1521395935d7b2929a3d3a56a9770a32edeb1feb16eac89177f8c5",
+      "description_SHA256": {
+        "train": "849c301657804ecf3d0495b8fa930f93e5e9bcd6a33bf5da0efb4b7a51c49209",
+        "valid": "48346460483bce4152a6a6b71d86558c32b3b9c336b159cdae7efd6b8a116168"
+      },
+      "bert_files_SHA256": {
+        "config.json": "88af762cfb15fa9ce183c84dcbfdc9d635196ba635dfe81f265fdd21d67f4c4c",
+        "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+        "tokenizer_config.json": "0f6d13e6f4da6f9e24f22ada6bc3be571123d858d7c0c05a8a7cd55a9c23c2e8",
+        "tokenizer.json": "55c5edcfb8936895e019b2d8f97dcb547734f25b29f95009155f4c8c15649aae",
+        "pytorch_model.bin": "8a693db616eaf647ed2bfe531e1fa446637358fc108a8bf04e8d4db17e837ee9"
+      },
+      "last_registered_cache": "external/simsv2_c5327d86ff15_fullseq_v2",
+      "last_registered_bert": "external/bert-base-chinese",
+      "baseline_checkpoints": {
+        "2026": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "60cfc6d0195856ba760e5a40dfe8309b17cc39d0d1acb4336fa066d27b966097",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2027": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "96daca2f2c06f5cb8e3eb1c6d61cedb095987fd2aadcbe6aec9d342f6913bac0",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2028": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "83897944b5b81be27b2885ada2b66e5b1320d3c1b19f73b32f77c4190571dcb6",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        }
+      }
+    },
+    "MOSI": {
+      "cache_suffix": "mosi_78e0f8b5ef8f_fullseq_v1",
+      "cache_manifest_SHA256": "b07ca9faec75b186a43351bc560c8710e94f0f27071d91ef1b374cc56ef37760",
+      "cache_schema": "CompleteModel_full_raw_TRAIN_VALID_v1",
+      "N": {
+        "train": 1284,
+        "valid": 229
+      },
+      "raw_SHA256": "78e0f8b5ef8ff71558e7307848fc1fa929ecb078203f565ab22b9daab2e02524",
+      "description_SHA256": {
+        "train": "07b279a2c3d97859a4645e9df0a15c1c3b17c523539ef605cdd0f2704c84f1ad",
+        "valid": "303ce4f60caa104854471efdf9ed0968e643cbfc1925c735a8b53764a0fbf9d3"
+      },
+      "bert_files_SHA256": {
+        "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "pytorch_model.bin": "ac51d3be8f2321620ee8adec9bf54f2f089d9cbaefe47ef19f880b71d29ad8ec"
+      },
+      "last_registered_cache": "external/mosi_78e0f8b5ef8f_fullseq_v1",
+      "last_registered_bert": "external/42a6c753381ba74055f7",
+      "baseline_checkpoints": {
+        "2026": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "71309ca9da98dd25210716ab16e37c2a82e7348efd5d7592923e2d4579b19595",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2027": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "77597f1a5c8f9cf8dc987d102281a08b5c10f89c570f60eaa4a6c2d4174b4adc",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        },
+        "2028": {
+          "path": "external/best.pt",
+          "eligible_for_replay": true,
+          "expected_SHA256": "04ce7e87a9b9f16da792256c380327d6a9a22e8deef8e6da980f152c2f32aeb9",
+          "if_missing": "paired baseline is trained, never substitute a three-slot checkpoint"
+        }
+      }
+    }
+  }
+}

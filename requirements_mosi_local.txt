@@ -1,0 +1,4 @@
+# Exact observed local final MOSI environment; use its existing GPU environment.
+# Python3.9.13; torch2.8.0+cu128
+numpy==2.0.2
+transformers==4.57.6

@@ -1,0 +1,31 @@
+{
+  "schema": "MOSI_MATCHED_SCOPE_REPLICATION_RAW_L1_V1",
+  "dataset": "MOSI",
+  "TEST_used": false,
+  "seeds": [
+    2027
+  ],
+  "presets": [
+    {
+      "epochs": 32,
+      "patience": 6,
+      "batch_size": 4,
+      "eval_batch_size": 4,
+      "accumulation": 8,
+      "cpu_threads": 4,
+      "weight_decay": 0.0001,
+      "dropout": 0.15,
+      "decay_policy": "all",
+      "scheduler": "constant",
+      "warmup_ratio": 0.0,
+      "end_lr_factor": 1.0,
+      "lr": 0.000125,
+      "bert_lr": 2e-05,
+      "name": "lower_head",
+      "use_ema": false,
+      "ema_decay": 0.99
+    }
+  ],
+  "followup_rationale": "exploratory_secondary_two_regression_followup",
+  "authorization_SHA256": "0c836d6c44d0b7ae912cf3e47aa4b87ee0c748c882f3673291ef544f0b526c78"
+}

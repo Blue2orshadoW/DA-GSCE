@@ -1,0 +1,7 @@
+# Reference only. Reuse the accepted AutoDL environment; do not upgrade Torch.
+# Python == 3.8.10, CUDA toolkit build == 11.1
+# torch == 1.9.0+cu111 (already installed in the existing .venv)
+numpy==1.24.4
+transformers==4.30.2
+# Optional for automatic plots only; CSV summaries are independent of plotting.
+matplotlib==3.7.5
